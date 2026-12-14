@@ -89,7 +89,7 @@ Maps each `HealthReport` to a command:
 
 ## Example Output
 
-![Three-agent thermal monitor](two_agent_thermal.png)
+![two_agent_thermal.png](two_agent_thermal.png)
 
 *Placeholder: replace with the generated figure `two_agent_thermal.png`.*
 
